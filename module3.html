@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module3</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script type="module">
+        import {std_name,empinfo} from "./module3.js";
+        document.getElementById("demo").innerHTML=`Empolyee name is ${empinfo.ename} and Student name is ${std_name[2]}`;
+    </script>
+</body>
+</html>
